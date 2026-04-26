@@ -257,6 +257,13 @@
 Ожидать нажатия клавиши через Console.ReadKey().
 
 ### Тестирование
+<img width="152" height="401" alt="image" src="https://github.com/user-attachments/assets/1b85b551-9a77-48cb-b544-ef0db09fa832" />
+<img width="260" height="252" alt="image" src="https://github.com/user-attachments/assets/71b1ae9f-bcf4-4d7f-863f-522ec986e696" />
+<img width="347" height="148" alt="image" src="https://github.com/user-attachments/assets/f472c28c-09a6-4d44-bc8d-ba73e206424c" />
+<img width="482" height="119" alt="image" src="https://github.com/user-attachments/assets/c7c0d7cd-4127-44fc-aed9-f86278b28cc9" />
+<img width="578" height="340" alt="image" src="https://github.com/user-attachments/assets/8eb7de3f-97af-40bd-8e63-0b467573f212" />
+
+
 
 
 
@@ -603,6 +610,7 @@
 Ожидать нажатия клавиши (Console.ReadKey()).
 
 ### Тестирование
+<img width="702" height="958" alt="image" src="https://github.com/user-attachments/assets/040f986f-2521-4482-b56b-628de6affda6" />
 
 
 
